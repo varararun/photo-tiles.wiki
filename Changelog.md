@@ -2,17 +2,18 @@
 
 ### Features
 
-* **Methods:** reset feature
+* Reset feature
+* Unit test for PhotoTiles.js
 
 ### Bug/Issue Fixes
 
 * **none**
 
-# [v0.1.0](https://github.com/arvarghese/photo-tiles/0.1.0) (2017-02-01)
+# [v0.1.0](https://github.com/arvarghese/photo-tiles/releases/tag/0.1.1) (2017-02-01)
 
 ### Features
 
-* **Methods:** 
+* Initial release
 
 ### Bug/Issue Fixes
 
